@@ -361,37 +361,48 @@ html.light footer div {
 }
 
 /* -------------------------------------------------------------------------- */
-/* GLOBAL FONT SIZE OVERRIDES (BASE 20PX / 20PT ENHANCEMENT)                  */
+/* STRICT GLOBAL FONT SIZE OVERRIDE - ALL SITE ELEMENTS MINIMUM 20PX / 20PT   */
 /* -------------------------------------------------------------------------- */
-p, li, label, button, input, select, textarea {
-  line-height: 1.6;
+html, body, p, span, div, a, li, label, button, input, select, textarea, td, th, blockquote, code {
+  font-size: 20px !important;
+  line-height: 1.6 !important;
 }
 
-.text-xs {
-  font-size: 0.85rem !important; /* ~17px */
-}
-
-.text-sm {
-  font-size: 0.95rem !important; /* ~19px */
-}
-
+/* Tailwind Font Classes Overrides to Ensure Nothing Falls Below 20px */
+.text-\[10px\],
+.text-\[11px\],
+.text-xs,
+.text-sm,
 .text-base {
-  font-size: 1.05rem !important; /* ~21px */
+  font-size: 20px !important;
 }
 
 .text-lg {
-  font-size: 1.25rem !important; /* ~25px */
+  font-size: 24px !important;
 }
 
 .text-xl {
-  font-size: 1.4rem !important; /* ~28px */
+  font-size: 28px !important;
 }
 
 .text-2xl {
-  font-size: 1.65rem !important; /* ~33px */
+  font-size: 32px !important;
 }
 
-input, select, textarea, button {
-  font-size: 0.95rem !important;
+.text-3xl {
+  font-size: 38px !important;
 }
+
+/* Headings Scaling */
+h1 { font-size: 38px !important; font-weight: bold; }
+h2 { font-size: 32px !important; font-weight: bold; }
+h3 { font-size: 26px !important; font-weight: bold; }
+h4 { font-size: 23px !important; font-weight: bold; }
+h5, h6 { font-size: 21px !important; font-weight: bold; }
+
+/* Keep Font Awesome Icons proportional */
+i.fas, i.far, i.fab, i.fa {
+  font-size: 1.1em !important;
+}
+
 
