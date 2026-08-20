@@ -1,0 +1,16 @@
+{
+  "name": "curso-ia-empaques-plataforma",
+  "version": "1.0.0",
+  "description": "Plataforma web interactiva para el Curso de Inteligencia Artificial para Diseño, Producción y Comercialización de Impresos y Empaques",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
